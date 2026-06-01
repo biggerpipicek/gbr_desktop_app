@@ -1,0 +1,56 @@
+/* styles/light.qss */
+QMainWindow, QStackedWidget, .QWidget#mainContentArea {
+    background-color: #f5f5f5;
+}
+
+QWidget {
+    color: #1a1a1a;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 14px;
+}
+
+QLineEdit, QTableWidget, QGroupBox, QComboBox {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    padding: 6px;
+    color: #1a1a1a;
+}
+
+/* Explicit Table Header & Corner Fix */
+QHeaderView::section {
+    background-color: #e0e0e0;
+    color: #1a1a1a;
+    padding: 6px;
+    border: 1px solid #cccccc;
+}
+
+QTableCornerButton::section {
+    background-color: #e0e0e0;
+    border: 1px solid #cccccc;
+}
+
+QPushButton {
+    background-color: #0078d4;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+QPushButton:hover {
+    background-color: #005a9e;
+}
+
+QTableWidget {
+    background-color: #ffffff;
+    gridline-color: #cccccc;
+    border: 1px solid #cccccc;
+}
+
+QMessageBox {
+    background-color: #f5f5f5;
+}
+QMessageBox QLabel {
+    color: #1a1a1a;
+}
